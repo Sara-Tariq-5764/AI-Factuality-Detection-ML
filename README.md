@@ -9,8 +9,8 @@
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.0+-orange.svg)](https://scikit-learn.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Competition](https://img.shields.io/badge/Competition-Data4Good-purple.svg)](https://www.data4good.com)
-[![Stars](https://img.shields.io/github/stars/USERNAME/REPO.svg)](https://github.com/USERNAME/REPO/stargazers)
-[![Forks](https://img.shields.io/github/forks/USERNAME/REPO.svg)](https://github.com/USERNAME/REPO/network)
+[![Stars](https://img.shields.io/github/stars/Sara-Tariq-5764/AI-Factuality-Detection-ML.svg)](https://github.com/Sara-Tariq-5764/AI-Factuality-Detection-ML/stargazers)
+[![Forks](https://img.shields.io/github/forks/Sara-Tariq-5764/AI-Factuality-Detection-ML.svg)](https://github.com/Sara-Tariq-5764/AI-Factuality-Detection-ML/network)
 
 **Final CV AUC Score: 0.9354**
 
@@ -55,7 +55,7 @@ scikit-learn >= 1.0.0
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/Debadri1999/AI-Factuality-Detection-ML.git
+git clone https://github.com/Sara-Tariq-5764/AI-Factuality-Detection-ML.git
 cd AI-Factuality-Detection-ML
 ```
 
